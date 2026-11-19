@@ -1,0 +1,5 @@
+Konfigurasi,Waktu,Dilatih,Kompleksitas
+Baseline M1,(cache M1),0,rendah
+Varian A (ensemble x3),7.7s (teks saja),0,rendah (bungkus templat)
+Varian B (ensemble x4),9.8s (teks saja),0,rendah (bungkus templat)
++ terjemahan (opus-mt-id-en),92.0s + unduh ~300MB,0,sedang (model MT tambahan)

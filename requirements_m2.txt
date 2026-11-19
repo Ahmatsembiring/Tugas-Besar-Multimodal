@@ -1,0 +1,4 @@
+# tambahan untuk M2 (b) prompt ensemble + terjemahan
+# (torch, transformers, sentence-transformers, pillow, pandas, numpy sudah dari M1)
+sentencepiece
+sacremoses
