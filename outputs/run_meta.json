@@ -1,0 +1,19 @@
+{
+  "seed": 0,
+  "N_val": 275,
+  "N_train": 2072,
+  "image_model": "clip-ViT-B-32",
+  "text_model": "clip-ViT-B-32-multilingual-v1",
+  "columns": {
+    "id_text": "caption_id",
+    "en_text": "caption_en",
+    "image": "image_id"
+  },
+  "k_map": 10,
+  "device": "cpu",
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "wall_time_sec": 13.8
+}

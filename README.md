@@ -1,0 +1,48 @@
+# M1 - Baseline cross-modal retrieval (Kelompok T04 "Pasti Lulus")
+
+Mata kuliah IF25-40304 Pembelajaran Mesin Multimodal. Baseline pencarian
+gambar-teks pada SEA-VL Indonesian subset, encoder **beku**, berjalan di **CPU**.
+
+## Isi
+- `m1_baseline.py` - pipeline end-to-end (baca CSV -> embed -> cosine -> peringkat -> metrik)
+- `requirements.txt` - paket Python
+- `outputs/` - hasil (metrik, contoh, figur, meta) [terisi setelah dijalankan]
+- `cache/`   - embedding .npy (dipakai ulang di M2) [terisi setelah dijalankan]
+
+## Model (frozen, multilingual)
+- Gambar: `clip-ViT-B-32`
+- Teks ID & EN: `clip-ViT-B-32-multilingual-v1` (satu ruang embedding dengan gambar)
+
+## Cara menjalankan
+```bash
+pip install -r requirements.txt
+
+# 1) cek dulu kolom & path gambar terdeteksi benar:
+python m1_baseline.py --data_dir "PATH/ke/bundle-mahasiswa" --inspect
+
+# 2) jalankan penuh (encoding di-cache; run kedua jauh lebih cepat):
+python m1_baseline.py --data_dir "PATH/ke/bundle-mahasiswa" --seed 0
+```
+`--data_dir` menunjuk folder berisi `train.csv`, `val.csv`, dan `images/`.
+
+Jika deteksi kolom salah, buka `m1_baseline.py`, isi dict `COL` di bagian atas
+sesuai nama kolom yang benar (lihat keluaran `--inspect`), lalu jalankan lagi.
+
+## Keluaran
+- `outputs/metrics_val.csv` & `metrics_val.md` - Recall@1/5/10 + mAP@10, 4 arah, + language gap
+- `outputs/contoh_query_id.md` + `outputs/figures/contoh_*.png` - 10 contoh query ID (dari TRAIN, >=2 gagal)
+- `outputs/audit_ringkas.md` - sebaran kategori/lokasi, caption identik train-val
+- `outputs/run_meta.json` - seed, model, perangkat, waktu jalan, versi
+
+## Catatan metodologi
+- Angka metrik **hanya** dari `val.csv`. Contoh ditampilkan dari `train.csv`
+  untuk menghindari leakage ke val (sesuai instruksi).
+- Satu pasangan benar per query: `AP@K = 1/peringkat` bila peringkat <= K, selain itu 0.
+- Language gap = R@1(EN) - R@1(ID) pada arah yang sama.
+
+## Atribusi data
+Data: SEA-VL Indonesian subset (KORIKA-AI/sea-vl_crowdsourcing_id), diturunkan
+dari SEACrowd/sea-vlcrowdsourcing, lisensi **CC BY-SA 4.0**
+(creativecommons.org/licenses/by-sa/4.0). Sitasi: Cahyawijaya et al. (2025),
+"Crowdsource, Crawl, or Generate? Creating SEA-VL, a Multicultural
+Vision-Language Dataset for Southeast Asia", ACL.
