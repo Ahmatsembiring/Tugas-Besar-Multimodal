@@ -1,0 +1,56 @@
+{
+  "tau": 0.05,
+  "templates_B": [
+    "{c}",
+    "foto {c} di Indonesia",
+    "gambar {c}",
+    "{c}, budaya Indonesia"
+  ],
+  "cases": [
+    {
+      "image_id": "svl_140083990",
+      "case_type": "negasi",
+      "terjemahan_en": [
+        "Field rice with potato perkedel.",
+        "Field rice without potato perkedels",
+        "Field rice"
+      ]
+    },
+    {
+      "image_id": "svl_144424965",
+      "case_type": "atribut",
+      "terjemahan_en": [
+        "The musical mask dance with the red mask",
+        "The musical mask dance with the blue mask",
+        "mask dance"
+      ]
+    },
+    {
+      "image_id": "svl_140084397",
+      "case_type": "relasi",
+      "terjemahan_en": [
+        "The peatong dancer took a picture in front of the big-hidden temple.",
+        "The peatong dancer took a picture behind the big-time temple",
+        "a smidget dancer."
+      ]
+    },
+    {
+      "image_id": "svl_140084452",
+      "case_type": "penanda budaya",
+      "terjemahan_en": [
+        "A typical chicken honeyra with peanut sauce",
+        "A typical chicken ponoorogo with peanut sauce",
+        "Chicken sate"
+      ]
+    },
+    {
+      "image_id": "svl_140084508",
+      "case_type": "relasi",
+      "terjemahan_en": [
+        "Two people took a picture in front of a white crater",
+        "two people taking pictures behind the white crater",
+        "white crater"
+      ]
+    }
+  ]
+}
