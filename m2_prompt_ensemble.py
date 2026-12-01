@@ -21,6 +21,14 @@ Jalankan:
   python m2_prompt_ensemble.py --data_dir "bundle-mahasiswa" --cache_dir cache --seed 0
   # tanpa komponen terjemahan (lebih cepat, tanpa unduh model MT):
   python m2_prompt_ensemble.py --data_dir "bundle-mahasiswa" --cache_dir cache --no_translate
+
+Atribusi & Lisensi Data:
+  Data: SEA-VL Indonesian subset (KORIKA-AI/sea-vl_crowdsourcing_id), diturunkan
+  dari SEACrowd/sea-vl_crowdsourcing, lisensi CC BY-SA 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/).
+  Sitasi: Cahyawijaya et al. (2025), "Crowdsource, Crawl, or Generate? Creating
+  SEA-VL, a Multicultural Vision-Language Dataset for Southeast Asia", ACL.
+  Artefak turunan yang dibagikan memakai lisensi yang sama (CC BY-SA 4.0).
 """
 import argparse, os, sys, json, time, platform
 import numpy as np

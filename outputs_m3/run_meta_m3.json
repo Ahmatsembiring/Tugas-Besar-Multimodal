@@ -1,0 +1,21 @@
+{
+  "seed": 0,
+  "device": "cpu",
+  "image_model": "clip-ViT-B-32",
+  "text_model": "clip-ViT-B-32-multilingual-v1",
+  "mt_model": "Helsinki-NLP/opus-mt-id-en",
+  "templates_B": [
+    "{c}",
+    "foto {c} di Indonesia",
+    "gambar {c}",
+    "{c}, budaya Indonesia"
+  ],
+  "logit_scale": 100.0,
+  "split_used": "val (frozen M2, no tuning; test set untouched)",
+  "hard_pass": 4,
+  "obj_pass": 5,
+  "hard_mean_p": 0.668,
+  "obj_mean_p": 0.943,
+  "python": "3.14.7",
+  "wall_time_sec": 23.9
+}

@@ -1,0 +1,11 @@
+#,Query,P(kandidat benar),P(pengecoh),Lolos?
+1,[Negasi] nasi padang dengan perkedel kentang (vs: nasi padang tanpa perkedel kentang),0.4534,0.5466,Tidak
+2,[Atribut] tiga penari gambyong berkostum kuning sedang duduk (vs: tiga penari gambyong berkostum biru sedang duduk),0.9927,0.0073,Ya
+3,[Relasi (spasial)] dua penari membawa pedang di tangan kanan dan tameng di tangan kiri (vs: dua penari membawa tameng di tangan kanan dan pedang di tangan kiri),0.5678,0.4322,Ya
+4,[Relasi (pengikatan atribut-aksi)] penari berbaju merah berdiri di belakang stupa dan penari berbaju biru duduk di rumput (vs: penari berbaju biru berdiri di belakang stupa dan penari berbaju merah duduk di rumput),0.6431,0.3569,Ya
+5,[Penanda budaya] kemeja batik khas Jawa dengan motif parang (vs: kemeja batik khas Cirebon dengan motif mega mendung),0.6829,0.3171,Ya
+6,[Objek tunggal #1] nasi padang (vs: soto ayam),0.7269,0.2731,Ya
+7,[Objek tunggal #2] penari tradisional Indonesia (vs: candi batu kuno),0.9991,0.0009,Ya
+8,[Objek tunggal #3] penari tradisional membawa pedang dan tameng (vs: hidangan kue tradisional),0.9991,0.0009,Ya
+9,[Objek tunggal #4] penari di sekitar miniatur stupa candi (vs: perahu kayu di tepi pantai),1.0,0.0,Ya
+10,[Objek tunggal #5] kemeja batik (vs: nasi tumpeng),0.9899,0.0101,Ya

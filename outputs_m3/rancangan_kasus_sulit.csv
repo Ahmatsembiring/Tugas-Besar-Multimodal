@@ -1,0 +1,6 @@
+#,Gambar (image_id),Jenis kasus,Query A,Query B
+1,svl_140083990,Negasi,nasi padang dengan perkedel kentang,nasi padang tanpa perkedel kentang
+2,svl_140084661,Atribut,tiga penari gambyong berkostum kuning sedang duduk,tiga penari gambyong berkostum biru sedang duduk
+3,svl_141004074,Relasi (spasial),dua penari membawa pedang di tangan kanan dan tameng di tangan kiri,dua penari membawa tameng di tangan kanan dan pedang di tangan kiri
+4,svl_140084416,Relasi (pengikatan atribut-aksi),penari berbaju merah berdiri di belakang stupa dan penari berbaju biru duduk di rumput,penari berbaju biru berdiri di belakang stupa dan penari berbaju merah duduk di rumput
+5,svl_140084373,Penanda budaya,kemeja batik khas Jawa dengan motif parang,kemeja batik khas Cirebon dengan motif mega mendung

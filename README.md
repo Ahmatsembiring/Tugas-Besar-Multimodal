@@ -4,10 +4,12 @@ Mata kuliah IF25-40304 Pembelajaran Mesin Multimodal. Baseline pencarian
 gambar-teks pada SEA-VL Indonesian subset, encoder **beku**, berjalan di **CPU**.
 
 ## Isi
-- `m1_baseline.py` - pipeline end-to-end (baca CSV -> embed -> cosine -> peringkat -> metrik)
-- `requirements.txt` - paket Python
-- `outputs/` - hasil (metrik, contoh, figur, meta) [terisi setelah dijalankan]
-- `cache/`   - embedding .npy (dipakai ulang di M2) [terisi setelah dijalankan]
+- `m1_baseline.py` - pipeline end-to-end M1 (baca CSV -> embed -> cosine -> peringkat -> metrik)
+- `m2_prompt_ensemble.py` - eksperimen M2 prompt ensemble + terjemahan ID->EN (fusi)
+- `m3_hard_cases.py` - uji kasus sulit M3 (negasi, atribut, relasi, penanda budaya) & perbandingan objek tunggal
+- `requirements.txt` & `requirements_m2.txt` - paket Python
+- `outputs/`, `outputs_m2/`, `outputs_m3/` - hasil eksperimen M1, M2, dan M3
+- `cache/`   - embedding .npy (dipakai ulang di M2 & M3)
 
 ## Model (frozen, multilingual)
 - Gambar: `clip-ViT-B-32`
@@ -20,8 +22,15 @@ pip install -r requirements.txt
 # 1) cek dulu kolom & path gambar terdeteksi benar:
 python m1_baseline.py --data_dir "PATH/ke/bundle-mahasiswa" --inspect
 
-# 2) jalankan penuh (encoding di-cache; run kedua jauh lebih cepat):
-python m1_baseline.py --data_dir "PATH/ke/bundle-mahasiswa" --seed 0
+# 2) jalankan M1 penuh (encoding di-cache; run kedua jauh lebih cepat):
+python m1_baseline.py --data_dir "bundle-mahasiswa" --seed 0
+
+# 3) jalankan M2 (prompt ensemble + terjemahan ID->EN):
+pip install -r requirements_m2.txt
+python m2_prompt_ensemble.py --data_dir "bundle-mahasiswa" --cache_dir cache --seed 0
+
+# 4) jalankan M3 (uji kasus sulit dengan sistem terbaik M2):
+python m3_hard_cases.py --data_dir "bundle-mahasiswa" --cache_dir cache --out_dir outputs_m3 --seed 0
 ```
 `--data_dir` menunjuk folder berisi `train.csv`, `val.csv`, dan `images/`.
 
@@ -40,9 +49,10 @@ sesuai nama kolom yang benar (lihat keluaran `--inspect`), lalu jalankan lagi.
 - Satu pasangan benar per query: `AP@K = 1/peringkat` bila peringkat <= K, selain itu 0.
 - Language gap = R@1(EN) - R@1(ID) pada arah yang sama.
 
-## Atribusi data
+## Atribusi data & lisensi
 Data: SEA-VL Indonesian subset (KORIKA-AI/sea-vl_crowdsourcing_id), diturunkan
-dari SEACrowd/sea-vlcrowdsourcing, lisensi **CC BY-SA 4.0**
-(creativecommons.org/licenses/by-sa/4.0). Sitasi: Cahyawijaya et al. (2025),
+dari SEACrowd/sea-vl_crowdsourcing, lisensi **CC BY-SA 4.0**
+(https://creativecommons.org/licenses/by-sa/4.0/). Sitasi: Cahyawijaya et al. (2025),
 "Crowdsource, Crawl, or Generate? Creating SEA-VL, a Multicultural
 Vision-Language Dataset for Southeast Asia", ACL.
+Setiap artefak turunan dari dataset yang dibagikan memakai lisensi yang sama (**CC BY-SA 4.0**).
