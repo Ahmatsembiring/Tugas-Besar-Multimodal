@@ -1,0 +1,10 @@
+lipatan_atau_kelompok,n_heldout,sistem_terpilih,teks_ID->gambar R@1,teks_ID->gambar R@5,teks_ID->gambar R@10,teks_ID->gambar mAP@10,gambar->teks_ID R@1
+kuliner,898,B+MT bobot ens=0.25,5.2339,13.4744,20.2673,9.1251,7.2383
+lain-lain,446,B+MT bobot ens=0.25,20.6278,39.2377,49.7758,29.2484,22.4215
+tarian,275,B+MT bobot ens=0.25,9.4545,19.6364,23.6364,13.5013,8.7273
+arsitektur/bangunan,203,B+MT bobot ens=0.25,13.3005,33.9901,48.2759,22.3325,19.2118
+wayang/seni,150,B+MT bobot ens=0.25,32.0,58.6667,72.0,42.3294,36.6667
+tempat/alam,146,B+MT bobot ens=0.25,30.8219,60.9589,74.6575,44.0707,32.1918
+pakaian/tekstil,105,B+MT bobot ens=0.25,22.8571,54.2857,72.381,36.3129,24.7619
+flora/fauna,66,B+MT bobot ens=0.25,42.4242,75.7576,89.3939,56.746,48.4848
+gabungan-kecil,58,B+MT bobot ens=0.25,36.2069,67.2414,87.931,49.7667,37.931
