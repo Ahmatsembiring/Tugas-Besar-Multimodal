@@ -1,0 +1,12 @@
+category,n_val,status_kelas,ID->G R@1,ID->G R@5,ID->G R@10,ID->G mAP@10,G->ID R@1,G->ID mAP@10
+kuliner,106,Cukup,0.1415,0.283,0.4434,0.2087,0.2075,0.2966
+lain-lain,52,Cukup,0.25,0.4808,0.5577,0.3573,0.25,0.307
+tarian,32,Cukup,0.1875,0.4688,0.6562,0.3148,0.1875,0.2984
+arsitektur/bangunan,24,Cukup,0.2917,0.4167,0.5833,0.3705,0.2083,0.3897
+wayang/seni,18,Cukup,0.6111,0.6667,0.6667,0.6389,0.6111,0.6747
+tempat/alam,17,Cukup,0.4118,0.7647,0.8824,0.5511,0.3529,0.5294
+pakaian/tekstil,12,Jarang (n<15),0.25,0.4167,0.6667,0.3281,0.4167,0.625
+flora/fauna,8,Jarang (n<15),0.375,0.875,1.0,0.6012,0.5,0.5868
+transportasi,4,Jarang (n<15),1.0,1.0,1.0,1.0,1.0,1.0
+upacara/ritual,2,Jarang (n<15),0.5,0.5,1.0,0.5556,0.0,0.1
+alat musik,0,Absen di val (n_train=4),,,,,,

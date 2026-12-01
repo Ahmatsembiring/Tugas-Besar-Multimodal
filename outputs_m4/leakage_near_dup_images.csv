@@ -1,0 +1,14 @@
+val_image_id,train_image_id,img_cos,same_category,val_category,val_caption_id,train_caption_id
+svl_143496874,svl_143496875,0.9667,True,pakaian/tekstil,"Pakaian batik Indonesia terbuat dari kain batik yang kaya akan makna budaya, dengan pola dan warna yang mengesankan dan simbolis.","Baju batik berasal dari Indonesia, yang menggunakan kain batik yang dihasilkan dengan teknik tradisional, menciptakan motif-motif khas yang menjadi ciri khas budaya Indonesia."
+svl_147563235,svl_147563138,0.9631,True,arsitektur/bangunan,"Relief candi prambanan, candi umat hindu","Relief candi prambanan, candi umat hindu"
+svl_143496870,svl_143496871,0.9547,True,pakaian/tekstil,"Ini adalah kemeja Batik. Batik berasal dari Indonesia, yang dibuat dari kain batik yang kaya akan makna budaya, dengan pola dan warna yang mengesankan dan penuh simbol.",A grey colored Batik shirt seen from the back side.
+svl_140084571,svl_140084573,0.9546,True,tarian,Posisi tanjak yang dilakukan oleh para penari gedruk buto saat pementasan.,"Gerakan serempak yang dilakukan oleh ketiga penari gedruk buto, kesenian tradisional Magelang."
+svl_143496781,svl_141004060,0.9543,True,tarian,Tarian barong menceritakan tentang mitologis gambaran binatang yang memiliki kekuatan gaib dan dianggap dapat melindungi manusia.,Ini adalah tarian barong dari Bali
+svl_140084569,svl_140084573,0.953,True,tarian,Potret penari gedruk buto yang merupakan kesenian tradisional khas Magelang.,"Gerakan serempak yang dilakukan oleh ketiga penari gedruk buto, kesenian tradisional Magelang."
+svl_147562981,svl_147563360,0.9428,False,tempat/alam,tiga perempuan berdiri didepan gunung bromo,Pusung Gedhe atau biasa disebut sebagai Pasir Berbisik di Taman Nasional Bromo Tengger Semeru
+svl_140084416,svl_140084417,0.9341,True,tarian,Para pelaku tari restorasi borobudur sedang melakukan pose semedi di depan miniatur stupa candi borobudur.,Keempat penari yang berperan sebagai ajudan dalam tari restorasi borobudur duduk di bawah pimpinan penari yang berperan sebagai seorang bule dengan baju berwarna merah dan wig putih.
+svl_140084701,svl_140084703,0.9258,True,tarian,Pose memegang panah yang dilakukan oleh para penari Gendewa.,Tampak samping dari para penari Gendewa yang sedang memegang busur panah.
+svl_140084768,svl_140084769,0.9248,True,tarian,Posisi mengepakkan sayap yang dilakukan oleh ketiga penari Tari Kupu-Kupu.,Tari Kupu-Kupu yang sedang diperagakan oleh tiga orang.
+svl_141004343,svl_141004345,0.9248,True,tarian,Foto penari Grebek Gethuk yang sedang duduk di tangga bebatuan.,Foto yang dilakukan oleh para penari Gebrek Gethug dengan posisi tangan ngithing.
+svl_142644532,svl_142644531,0.9233,False,arsitektur/bangunan,Persawahan khas Bali dengan bangunan gubuk atau kubu,Terasering sawah yang baru ditaman.
+svl_142113427,svl_142113425,0.9221,True,tarian,Penari berpakaian Lurik sedang melakukan pose gerakan khas Buto Cakil.,Empat penari wanita dan dua penari pria dalam sebuah karya tari bernama Nusaraya.

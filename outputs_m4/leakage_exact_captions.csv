@@ -1,0 +1,12 @@
+val_image_id,train_image_id,n_train_matches,category,caption_id,img_cos
+svl_142113168,svl_142113165,1,kuliner,"Mie Gacoan, mie pedas populer di Indonesia",0.8413
+svl_143496626,svl_143496628,1,lain-lain,Barang-barang antik tradisional di pasar tradisional,0.8158
+svl_147562988,svl_147562986,1,lain-lain,Coto Makassar dengan kuah putih,0.789
+svl_147563196,svl_147563198,2,pakaian/tekstil,"Desa adat Sade di Pulau Lombok, desa adat suku sasak yang masih mempertahankan rumah dan arsitektur tradisional suku sasak",0.7522
+svl_147563235,svl_147563138,1,arsitektur/bangunan,"Relief candi prambanan, candi umat hindu",0.9631
+svl_147563385,svl_147563370,2,kuliner,Taman Nasional Bromo Tengger Semeru,0.8451
+svl_147563399,svl_147563405,3,tempat/alam,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",0.8039
+svl_147563401,svl_147563405,3,tempat/alam,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",0.8409
+svl_147563431,svl_147563094,5,arsitektur/bangunan,"Kompleks Candi Prambanan, candi umat hindu di Yogyakarta",0.8922
+svl_147563465,svl_147563269,1,kuliner,"Bakso, jenis bola daging yang lazim ditemukan pada masakan Indonesia",0.7474
+svl_147770359,svl_147770358,1,arsitektur/bangunan,"Monumen Solidaritas Asia Afrika adalah monumen yang terletak di Kota Bandung, Jawa Barat, untuk memperingati Konferensi Asia Afrika tahun 1955.",0.727

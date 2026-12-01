@@ -81,3 +81,33 @@ dari SEACrowd/sea-vlcrowdsourcing, lisensi **CC BY-SA 4.0**
 "Crowdsource, Crawl, or Generate? Creating SEA-VL, a Multicultural
 Vision-Language Dataset for Southeast Asia", ACL. Kode dan hasil turunan M3
 memakai lisensi yang sama (CC BY-SA 4.0).
+
+
+---
+
+## M4 - Protokol evaluasi, random vs grouped split, audit leakage, dan prediksi test privat
+
+Kode reproduksi final: `m4_protocol_eval.py`. Memakai model terbaik M2 yang dibekukan
+(`clip-ViT-B-32` + `clip-ViT-B-32-multilingual-v1` + prompt ensemble Varian B + terjemahan
+ID→EN `Helsinki-NLP/opus-mt-id-en`, fusi L2-sum, 0 parameter dilatih, CPU, deterministik).
+
+```bash
+# 1) Jalankan evaluasi protokol M4, random vs grouped split, audit leakage, dan dry-run format LMS:
+python m4_protocol_eval.py --data_dir bundle-mahasiswa --cache_dir cache --out_dir outputs_m4 --seed 0 --offline
+
+# 2) Jalankan prediksi test set privat (saat berkas query & galeri test dirilis Dosen di LMS):
+python m4_protocol_eval.py --predict_test \
+  --test_queries path/ke/test_queries.csv \
+  --test_gallery path/ke/test_gallery.csv \
+  --test_img_dir path/ke/test_images \
+  --out_csv Tugas-M4/hasil_test_kelompok_04.csv \
+  --top_k 10 --seed 0 --offline
+```
+
+### Keluaran M4
+- `outputs_m4/ringkasan_m4.md` & `run_meta_m4.json` - ringkasan lengkap hasil M4 & metadata eksekusi
+- `outputs_m4/random_vs_grouped.csv` & `grouped_fold_details.csv` - perbandingan random split (5 seed) vs grouped split by `category` (5 fold, N=273)
+- `outputs_m4/val_per_category.csv` - evaluasi per-kategori & penanganan kelas jarang (micro vs macro, flag `n < 15`)
+- `outputs_m4/leakage_audit.json`, `leakage_near_dup_images.csv`, `leakage_exact_captions.csv`, `leakage_near_dup_captions.csv` - bukti audit leakage akhir
+- `outputs_m4/dryrun_prediksi_val_format_lms.csv` - verifikasi format pengajuan LMS (`arah,query_id,rank,hasil_id`)
+- `Tugas-M4/m4_protokol_kelompok_04.docx` & `Tugas-M4/m4_protokol_kelompok_04.pdf` - dokumen protokol M4 siap kumpul (tinggal melengkapi nama & NIM anggota di Tabel 3)

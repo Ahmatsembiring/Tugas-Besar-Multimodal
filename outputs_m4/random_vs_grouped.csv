@@ -1,0 +1,10 @@
+Model & Arah,Skema split,R@1,R@5,R@10,mAP@10
+"Frozen M2 Terbaik (ID->G, N=273)",Random split (5 seed),0.2234 ± 0.0406,0.4571 ± 0.0302,0.5766 ± 0.0448,0.3240 ± 0.0371
+"Frozen M2 Terbaik (ID->G, N=273)","Grouped split (category, 5 fold)",0.1858 ± 0.0807,0.3678 ± 0.1393,0.4781 ± 0.1663,0.2652 ± 0.1067
+"Frozen M2 Terbaik (ID->G, N=273)",Selisih (Grouped - Random),-0.0377,-0.0894,-0.0985,-0.0588
+"Frozen M2 Terbaik (G->ID, N=273)",Random split (5 seed),0.2696 ± 0.0288,0.4894 ± 0.0441,0.5978 ± 0.0463,0.3631 ± 0.0332
+"Frozen M2 Terbaik (G->ID, N=273)","Grouped split (category, 5 fold)",0.2167 ± 0.0957,0.4086 ± 0.1523,0.5064 ± 0.1740,0.2990 ± 0.1195
+"Frozen M2 Terbaik (G->ID, N=273)",Selisih (Grouped - Random),-0.0529,-0.0807,-0.0914,-0.0641
+"Probe Ridge terlatih (ID->G, N=273)",Random split (5 seed),0.0381 ± 0.0085,0.1495 ± 0.0130,0.2535 ± 0.0226,0.0878 ± 0.0077
+"Probe Ridge terlatih (ID->G, N=273)","Grouped split (category, 5 fold)",0.0186 ± 0.0072,0.0790 ± 0.0213,0.1292 ± 0.0377,0.0454 ± 0.0138
+"Probe Ridge terlatih (ID->G, N=273)",Selisih (Grouped - Random),-0.0195,-0.0705,-0.1242,-0.0424

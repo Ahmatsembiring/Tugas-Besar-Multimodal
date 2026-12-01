@@ -1,0 +1,3 @@
+arah,query_id,rank,hasil_id
+teks_ID->gambar,<query_id>,1,<image_id>
+teks_ID->gambar,<query_id>,2,<image_id>

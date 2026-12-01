@@ -1,0 +1,61 @@
+{
+  "seed": 0,
+  "seeds_split": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "device": "cpu",
+  "image_model": "clip-ViT-B-32",
+  "text_model": "clip-ViT-B-32-multilingual-v1",
+  "mt_model": "Helsinki-NLP/opus-mt-id-en",
+  "templates_B": [
+    "{c}",
+    "foto {c} di Indonesia",
+    "gambar {c}",
+    "{c}, budaya Indonesia"
+  ],
+  "eval_gallery_size_controlled": 273,
+  "val_micro_id2g": {
+    "R@1": 0.2545454545454545,
+    "R@5": 0.44363636363636366,
+    "R@10": 0.5818181818181818,
+    "mAP@10": 0.3432352092352092
+  },
+  "val_micro_g2id": {
+    "R@1": 0.27636363636363637,
+    "R@5": 0.49818181818181817,
+    "R@10": 0.6363636363636364,
+    "mAP@10": 0.3775858585858586
+  },
+  "val_macro_id2g": {
+    "R@1": 0.40186,
+    "R@5": 0.58724,
+    "R@10": 0.7456400000000001,
+    "mAP@10": 0.49261999999999995
+  },
+  "leakage_summary": {
+    "train_rows": 2072,
+    "val_rows": 275,
+    "image_id_overlap": 0,
+    "exact_md5_overlap_train_val": 0,
+    "exact_md5_dup_within_train": 0,
+    "exact_md5_dup_within_val": 0,
+    "dhash_hamming_le_6_train_val": 1,
+    "img_cos_ge_098": 0,
+    "img_cos_ge_095": 6,
+    "img_cos_ge_092": 13,
+    "img_cos_ge_090": 23,
+    "exact_caption_id_unique": 10,
+    "exact_caption_id_val_rows": 11,
+    "exact_caption_en_unique": 10,
+    "exact_caption_en_val_rows": 11,
+    "txt_cos_ge_099": 16,
+    "txt_cos_ge_098": 26,
+    "txt_cos_ge_095": 114
+  },
+  "python": "3.13.7",
+  "wall_time_sec": 14.0
+}

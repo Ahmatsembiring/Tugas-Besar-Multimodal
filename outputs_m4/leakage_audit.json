@@ -1,0 +1,29 @@
+{
+  "train_rows": 2072,
+  "val_rows": 275,
+  "image_id_overlap": 0,
+  "exact_md5_overlap_train_val": 0,
+  "exact_md5_dup_within_train": 0,
+  "exact_md5_dup_within_val": 0,
+  "dhash_hamming_le_6_train_val": 1,
+  "img_cos_ge_098": 0,
+  "img_cos_ge_095": 6,
+  "img_cos_ge_092": 13,
+  "img_cos_ge_090": 23,
+  "exact_caption_id_unique": 10,
+  "exact_caption_id_val_rows": 11,
+  "exact_caption_en_unique": 10,
+  "exact_caption_en_val_rows": 11,
+  "txt_cos_ge_099": 16,
+  "txt_cos_ge_098": 26,
+  "txt_cos_ge_095": 114,
+  "dhash_pairs": [
+    {
+      "val_image_id": "svl_143496781",
+      "train_image_id": "svl_141004060",
+      "dhash_hamming": 0,
+      "val_category": "tarian",
+      "train_category": "tarian"
+    }
+  ]
+}
